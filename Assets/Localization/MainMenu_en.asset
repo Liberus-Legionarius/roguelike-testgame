@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MainMenu_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 8f1e4350292584141974c9a81936395c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10550243328
+    m_Localized: New Game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100325126144
+    m_Localized: Saves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140280066048
+    m_Localized: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 149767581696
+    m_Localized: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 146466664448
+    m_Localized: Statistics
+    m_Metadata:
+      m_Items: []
+  - m_Id: 188657168384
+    m_Localized: Ok
+    m_Metadata:
+      m_Items: []
+  - m_Id: 206294216704
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 224426192896
+    m_Localized: Are you sure you want to exit the game?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 284266328064
+    m_Localized: Gained XP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 319309737984
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 363081494528
+    m_Localized: Global Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 400964448256
+    m_Localized: Sounds Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425987665920
+    m_Localized: Music Volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451338039296
+    m_Localized: Total Number of Killed Enemies
+    m_Metadata:
+      m_Items: []
+  - m_Id: 486645690368
+    m_Localized: Total Number of Passed Floors
+    m_Metadata:
+      m_Items: []
+  - m_Id: 518631452672
+    m_Localized: Total Number of Passed Levels
+    m_Metadata:
+      m_Items: []
+  - m_Id: 584565911552
+    m_Localized: Total Number of Deaths
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

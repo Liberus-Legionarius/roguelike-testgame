@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: InventoryMagazine Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: InventoryMagazine
+  m_TableCollectionNameGuidString: 466b7d3826eadf345b7e077d17942461
+  m_Entries:
+  - m_Id: 7106719744
+    m_Key: IEsc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 105106632704
+    m_Key: Esc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 117773430784
+    m_Key: Q
+    m_Metadata:
+      m_Items: []
+  - m_Id: 128330493952
+    m_Key: Damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 167647899648
+    m_Key: FireDelay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 223646052352
+    m_Key: Reload
+    m_Metadata:
+      m_Items: []
+  - m_Id: 265501011968
+    m_Key: Accuracy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 323743117312
+    m_Key: ShootingType
+    m_Metadata:
+      m_Items: []
+  - m_Id: 364062961664
+    m_Key: Magazine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 411559260160
+    m_Key: Single
+    m_Metadata:
+      m_Items: []
+  - m_Id: 477414027264
+    m_Key: Automat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 616421650432
+    m_Key: Burst
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7881058588549972300
+  references:
+    version: 2
+    RefIds:
+    - rid: 7881058588549972300
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1777644482993

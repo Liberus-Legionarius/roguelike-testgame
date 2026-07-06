@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0befe558d5635ec4786bfdb192bc0ce8, type: 3}
+  m_Name: Shotgun
+  m_EditorClassIdentifier: Assembly-CSharp::GunStructureType
+  damage: 0
+  shootingType: 0
+  fireDelay: 0
+  fireBurstDelay: 0
+  fireBurstDuration: 0
+  magazine: 0
+  speedDebuff: 0
+  reloadDelay: 0
+  accuracy: 0
+  ergonomics: 0
+  bulletType: {fileID: 0}
+  stabilisation: 0
+  price: 0
+  typeOfMagazine: 4
+  title:
+    m_TableReference:
+      m_TableCollectionName: GUID:c256cf7e1aa75d34b8166f387b1f224e
+    m_TableEntryReference:
+      m_KeyId: 1916995629056
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  acceptableBarrels:
+  - {fileID: 11400000, guid: a197a100762933b4782b10b8f4e98e5e, type: 2}
+  acceptableHandle:
+  - {fileID: 11400000, guid: 553e0ff54e85a1843a5ff4c12e1b53f2, type: 2}
+  acceptableMagazine:
+  - {fileID: 11400000, guid: 50005a9b08ff56e4abae89e6fbccd063, type: 2}
+  acceptableButt:
+  - {fileID: 11400000, guid: 20da9243cf1543f4bbec7c005c5d8c65, type: 2}
+  - {fileID: 11400000, guid: df1df55946f78974080320be25fd6470, type: 2}
+  acceptableExtra:
+  - {fileID: 11400000, guid: df1df55946f78974080320be25fd6470, type: 2}
+  barrelPos: {x: 17, y: 2}
+  handlePos: {x: 0, y: 0}
+  magazinePos: {x: 0, y: 0}
+  buttPos: {x: -3.5, y: 1.5}
+  extraPos: {x: 0, y: 0}
+  globalPos: {x: 0, y: 0}
+  globalPosUI: {x: -50, y: 0}
+  sizeUI: 5
+  references:
+    version: 2
+    RefIds: []

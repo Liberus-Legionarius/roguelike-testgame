@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MainMenu Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: MainMenu
+  m_TableCollectionNameGuidString: 8f1e4350292584141974c9a81936395c
+  m_Entries:
+  - m_Id: 10550243328
+    m_Key: NewGame
+    m_Metadata:
+      m_Items: []
+  - m_Id: 100325126144
+    m_Key: Saves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140280066048
+    m_Key: Settings
+    m_Metadata:
+      m_Items: []
+  - m_Id: 146466664448
+    m_Key: Stats
+    m_Metadata:
+      m_Items: []
+  - m_Id: 149767581696
+    m_Key: Exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 188657168384
+    m_Key: OK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 206294216704
+    m_Key: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 224426192896
+    m_Key: ExitText
+    m_Metadata:
+      m_Items: []
+  - m_Id: 284266328064
+    m_Key: XPGained
+    m_Metadata:
+      m_Items: []
+  - m_Id: 319309737984
+    m_Key: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 363081494528
+    m_Key: GlobalVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 400964448256
+    m_Key: SoundsVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425987665920
+    m_Key: MusicVolume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 451338039296
+    m_Key: EnemiesKilled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 486645690368
+    m_Key: FloorsPassed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 518631452672
+    m_Key: LevelsPassed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 584565911552
+    m_Key: AllDeaths
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 7881058588549972277
+  references:
+    version: 2
+    RefIds:
+    - rid: 7881058588549972277
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1777641526219

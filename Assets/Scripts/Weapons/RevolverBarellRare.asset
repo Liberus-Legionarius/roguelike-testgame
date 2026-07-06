@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ef2ecd77b08e2b4180564638cab7070, type: 3}
+  m_Name: RevolverBarellRare
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  damage: 35
+  shootingType: 0
+  fireDelay: 1.5
+  fireBurstDelay: 0
+  fireBurstDuration: 0
+  magazine: 0
+  speedDebuff: 0
+  reloadDelay: 2
+  accuracy: 0.77
+  ergonomics: 0.5
+  bulletType: {fileID: 6308389219226925637, guid: 7ca1b2f5929a98b4597e79ce04f499d3, type: 3}
+  stabilisation: 1.04
+  price: 15
+  typeOfMagazine: 0
+  firing: {fileID: 8300000, guid: 37973911150cf2641b9c0939fe5de760, type: 3}
+  reloading: {fileID: 8300000, guid: 6c256d60e9b75d74985734ea1537cfb0, type: 3}
+  adjTitle:
+    m_TableReference:
+      m_TableCollectionName: GUID:c256cf7e1aa75d34b8166f387b1f224e
+    m_TableEntryReference:
+      m_KeyId: 2550897569792
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  sprite: {fileID: -6525135679629271190, guid: e23c0ad0df50dbd4983edb4207cfd29d, type: 3}
+  rarity: 0
+  priority: 1
+  references:
+    version: 2
+    RefIds: []

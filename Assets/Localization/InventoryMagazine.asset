@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: InventoryMagazine
+  m_EditorClassIdentifier: Unity.Localization.Editor::UnityEditor.Localization.StringTableCollection
+  m_SharedTableData: {fileID: 11400000, guid: 466b7d3826eadf345b7e077d17942461, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: fc3eaf06b3affcb459e9dcbb1958401c, type: 2}
+  - {fileID: 11400000, guid: 3e938c695da3dc745a5566804adff8fd, type: 2}
+  - {fileID: 11400000, guid: dec061d8afc616d43aca156f4f1a845f, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

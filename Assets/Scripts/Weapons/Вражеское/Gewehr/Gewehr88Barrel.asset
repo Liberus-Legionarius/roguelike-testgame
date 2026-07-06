@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ef2ecd77b08e2b4180564638cab7070, type: 3}
+  m_Name: Gewehr88Barrel
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  damage: 35
+  shootingType: 0
+  fireDelay: 0
+  fireBurstDelay: 0
+  fireBurstDuration: 0
+  magazine: 0
+  speedDebuff: 0
+  reloadDelay: 0
+  accuracy: 0.75
+  ergonomics: 0.8
+  bulletType: {fileID: 6308389219226925637, guid: 9468b043d63792a4880c4317daea6daa, type: 3}
+  stabilisation: 0.7
+  price: 50
+  typeOfMagazine: 0
+  firing: {fileID: 8300000, guid: 37973911150cf2641b9c0939fe5de760, type: 3}
+  reloading: {fileID: 8300000, guid: 6c256d60e9b75d74985734ea1537cfb0, type: 3}
+  adjTitle:
+    m_TableReference:
+      m_TableCollectionName: GUID:c256cf7e1aa75d34b8166f387b1f224e
+    m_TableEntryReference:
+      m_KeyId: 7787964264448
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  sprite: {fileID: 5378032486937185648, guid: d906ee3975519354cbc65c06eb6ff916, type: 3}
+  rarity: 0
+  priority: 1
+  references:
+    version: 2
+    RefIds: []

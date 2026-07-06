@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ef2ecd77b08e2b4180564638cab7070, type: 3}
+  m_Name: Flame2barrel
+  m_EditorClassIdentifier: Assembly-CSharp::GunPart
+  damage: 25
+  shootingType: 2
+  fireDelay: 0.05
+  fireBurstDelay: 0
+  fireBurstDuration: 0
+  magazine: 250
+  speedDebuff: 0.65
+  reloadDelay: 6
+  accuracy: 0.4
+  ergonomics: 0.85
+  bulletType: {fileID: 6308389219226925637, guid: e173e64896fa3cd4c83e919cd4755b56, type: 3}
+  stabilisation: 0.7
+  price: 250
+  typeOfMagazine: 2147483647
+  firing: {fileID: 8300000, guid: 64e53647c2c8e0d4ba6968bbf338ae4a, type: 3}
+  reloading: {fileID: 8300000, guid: 6c256d60e9b75d74985734ea1537cfb0, type: 3}
+  adjTitle:
+    m_TableReference:
+      m_TableCollectionName: GUID:c256cf7e1aa75d34b8166f387b1f224e
+    m_TableEntryReference:
+      m_KeyId: 3293905940480
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  sprite: {fileID: -3470447781287189523, guid: ced79952af50a474b8a74717102d72c5, type: 3}
+  rarity: 0
+  priority: 1
+  references:
+    version: 2
+    RefIds: []

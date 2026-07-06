@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: InGame_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 0eb21c902efa40843a4c32d8e3347146, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5567410176
+    m_Localized: Floor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84252553216
+    m_Localized: Congratulations!\nYou Win!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 126002655232
+    m_Localized: Sorry, you lose...
+    m_Metadata:
+      m_Items: []
+  - m_Id: 140070350848
+    m_Localized: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 166049869824
+    m_Localized: To Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1181310513152
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2230582437736448
+    m_Localized: Enter command...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

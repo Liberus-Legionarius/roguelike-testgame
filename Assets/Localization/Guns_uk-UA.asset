@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: Guns_uk-UA
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: uk-UA
+  m_SharedData: {fileID: 11400000, guid: c256cf7e1aa75d34b8166f387b1f224e, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1991184478208
+    m_Localized: Gewehr43
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2066723893248
+    m_Localized: Gewehr88
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2103059148800
+    m_Localized: Gewehr98
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2227755806720
+    m_Localized: Gewehr98K
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2394273869824
+    m_Localized: MP38/40
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2428226760704
+    m_Localized: Panzershreck
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2769395642368
+    m_Localized: Sturm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3170064920576
+    m_Localized: "\u0411\u043B\u0430\u0441\u0442\u0435\u0440-"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3431546220544
+    m_Localized: "\u0417\u0430\u0445\u0438\u0449\u0435\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3352622002176
+    m_Localized: "\u041F\u043E\u0434\u043E\u0432\u0436\u0435\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3293905940480
+    m_Localized: "\u041C\u043E\u0434\u0438\u0444\u0456\u043A\u043E\u0432\u0430\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3152532729856
+    m_Localized: "\u0422\u043E\u0447\u043A\u043E\u0432\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2743273517056
+    m_Localized: "\u041F\u0440\u0438\u043A\u043B\u0430\u0434\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2673232834560
+    m_Localized: "\u0414\u0432\u0443\u0437\u0430\u0440\u044F\u0434\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2580211560448
+    m_Localized: "\u0421\u0442\u0430\u043D\u0434\u0430\u0440\u0442\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2550897569792
+    m_Localized: "\u0420i\u0434\u043A\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2515690582016
+    m_Localized: "\u0421\u0442\u0430\u0440\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2481192431616
+    m_Localized: "\u0417\u0432\u0438\u0447\u0430\u0439\u043D\u0438\u0439 "
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2338229579776
+    m_Localized: "\u0412\u043E\u0433\u043D\u0435\u043C\u0435\u0442"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2286845161472
+    m_Localized: "\u041B\u0430\u0437\u0435\u0440"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1900981776384
+    m_Localized: "\u041F\u0456\u0441\u0442\u043E\u043B\u0435\u0442"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1905226412032
+    m_Localized: "\u0420\u0435\u0432\u043E\u043B\u044C\u0432\u0435\u0440"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1916995629056
+    m_Localized: "\u0414\u0440\u043E\u0431\u043E\u0432\u0438\u043A"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7787964264448
+    m_Localized: ' '
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1143fc7afe490c4cbd6767aec006212, type: 3}
+  m_Name: Bunker 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  title: German Bunker
+  floors:
+  - title: Kaiser's Last Hope
+    start:
+    - {fileID: 11400000, guid: 070ec3bc58526db429739ef971541104, type: 2}
+    corridor:
+    - {fileID: 11400000, guid: 8b94aef4878a29848baa7918c2919dd9, type: 2}
+    - {fileID: 11400000, guid: 4dd5f560e083c8c42b1bbb6d8ceabcdf, type: 2}
+    - {fileID: 11400000, guid: dd45cf00504fe354ea813cd7b6558307, type: 2}
+    combat:
+    - {fileID: 11400000, guid: aacc2192eec958545b9f9084c7dabab9, type: 2}
+    - {fileID: 11400000, guid: 308bcaa65334160429782965f4796e5d, type: 2}
+    hard:
+    - {fileID: 11400000, guid: 4b062f6483d65754bbc7124b87050224, type: 2}
+    - {fileID: 11400000, guid: 08760dcb8c1f825448dc2790e80930e6, type: 2}
+    - {fileID: 11400000, guid: 20c1a46253746914da884308bbda6842, type: 2}
+    market:
+    - {fileID: 11400000, guid: a29ddca310c020e408138400f2651407, type: 2}
+    - {fileID: 11400000, guid: 0c97926e2abb64c42b2d925823a7fffd, type: 2}
+    kladovka:
+    - {fileID: 11400000, guid: 90ee2494acbdc304eb02e54e733b2d77, type: 2}
+    - {fileID: 11400000, guid: 85e218e488bad774aa97e87425c94c52, type: 2}
+    boss:
+    - {fileID: 11400000, guid: ff113fafcce1a2841a30830f483dfd76, type: 2}
+    music: {fileID: 8300000, guid: 45eed06b2d93bf549833edbd030113b9, type: 3}
+  - title: Kaiser's Last Hope
+    start:
+    - {fileID: 11400000, guid: 070ec3bc58526db429739ef971541104, type: 2}
+    corridor:
+    - {fileID: 11400000, guid: 8b94aef4878a29848baa7918c2919dd9, type: 2}
+    - {fileID: 11400000, guid: 4dd5f560e083c8c42b1bbb6d8ceabcdf, type: 2}
+    - {fileID: 11400000, guid: dd45cf00504fe354ea813cd7b6558307, type: 2}
+    combat:
+    - {fileID: 11400000, guid: 308bcaa65334160429782965f4796e5d, type: 2}
+    - {fileID: 11400000, guid: aacc2192eec958545b9f9084c7dabab9, type: 2}
+    - {fileID: 11400000, guid: b12ce2300bfb6df458678b024e45b2a2, type: 2}
+    - {fileID: 11400000, guid: f3543fb35daa0eb4ab7fef725eeb89f3, type: 2}
+    - {fileID: 11400000, guid: 2e390bcc66b00354bb9a588a04ef861d, type: 2}
+    hard:
+    - {fileID: 11400000, guid: 4b062f6483d65754bbc7124b87050224, type: 2}
+    - {fileID: 11400000, guid: 08760dcb8c1f825448dc2790e80930e6, type: 2}
+    - {fileID: 11400000, guid: 20c1a46253746914da884308bbda6842, type: 2}
+    market:
+    - {fileID: 11400000, guid: a29ddca310c020e408138400f2651407, type: 2}
+    - {fileID: 11400000, guid: 0c97926e2abb64c42b2d925823a7fffd, type: 2}
+    kladovka:
+    - {fileID: 11400000, guid: 90ee2494acbdc304eb02e54e733b2d77, type: 2}
+    - {fileID: 11400000, guid: 85e218e488bad774aa97e87425c94c52, type: 2}
+    boss:
+    - {fileID: 11400000, guid: ff113fafcce1a2841a30830f483dfd76, type: 2}
+    music: {fileID: 8300000, guid: 45eed06b2d93bf549833edbd030113b9, type: 3}
+  - title: Kaiser's Last Hope
+    start:
+    - {fileID: 11400000, guid: 070ec3bc58526db429739ef971541104, type: 2}
+    corridor:
+    - {fileID: 11400000, guid: 8b94aef4878a29848baa7918c2919dd9, type: 2}
+    - {fileID: 11400000, guid: 4dd5f560e083c8c42b1bbb6d8ceabcdf, type: 2}
+    - {fileID: 11400000, guid: dd45cf00504fe354ea813cd7b6558307, type: 2}
+    combat:
+    - {fileID: 11400000, guid: 308bcaa65334160429782965f4796e5d, type: 2}
+    - {fileID: 11400000, guid: aacc2192eec958545b9f9084c7dabab9, type: 2}
+    - {fileID: 11400000, guid: b12ce2300bfb6df458678b024e45b2a2, type: 2}
+    - {fileID: 11400000, guid: f3543fb35daa0eb4ab7fef725eeb89f3, type: 2}
+    - {fileID: 11400000, guid: 2e390bcc66b00354bb9a588a04ef861d, type: 2}
+    hard:
+    - {fileID: 11400000, guid: 4b062f6483d65754bbc7124b87050224, type: 2}
+    - {fileID: 11400000, guid: 08760dcb8c1f825448dc2790e80930e6, type: 2}
+    - {fileID: 11400000, guid: 20c1a46253746914da884308bbda6842, type: 2}
+    market:
+    - {fileID: 11400000, guid: a29ddca310c020e408138400f2651407, type: 2}
+    - {fileID: 11400000, guid: 0c97926e2abb64c42b2d925823a7fffd, type: 2}
+    kladovka:
+    - {fileID: 11400000, guid: 90ee2494acbdc304eb02e54e733b2d77, type: 2}
+    - {fileID: 11400000, guid: 85e218e488bad774aa97e87425c94c52, type: 2}
+    boss:
+    - {fileID: 11400000, guid: ff113fafcce1a2841a30830f483dfd76, type: 2}
+    music: {fileID: 8300000, guid: 45eed06b2d93bf549833edbd030113b9, type: 3}

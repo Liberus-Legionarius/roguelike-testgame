@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0befe558d5635ec4786bfdb192bc0ce8, type: 3}
+  m_Name: MP38
+  m_EditorClassIdentifier: Assembly-CSharp::GunStructureType
+  damage: 0
+  shootingType: 0
+  fireDelay: 0
+  fireBurstDelay: 0
+  fireBurstDuration: 0
+  magazine: 0
+  speedDebuff: 0
+  reloadDelay: 0
+  accuracy: 0
+  ergonomics: 0
+  bulletType: {fileID: 0}
+  stabilisation: 0
+  price: 0
+  typeOfMagazine: 0
+  title:
+    m_TableReference:
+      m_TableCollectionName: GUID:c256cf7e1aa75d34b8166f387b1f224e
+    m_TableEntryReference:
+      m_KeyId: 2394273869824
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  acceptableBarrels:
+  - {fileID: 11400000, guid: 3ab623d95732c264a836c734dc419c0f, type: 2}
+  acceptableHandle:
+  - {fileID: 11400000, guid: 08f2e8ba15ad94748bfa43470ac6b23b, type: 2}
+  acceptableMagazine:
+  - {fileID: 11400000, guid: a70ad0a918672b44982d67a132ead6b3, type: 2}
+  acceptableButt:
+  - {fileID: 11400000, guid: 7ac110420bfd59143b7bb87adecf92da, type: 2}
+  - {fileID: 11400000, guid: 542ac71826544274fbdcca58a1043334, type: 2}
+  - {fileID: 11400000, guid: 0a3228cba64a88f4d9982bec26689b81, type: 2}
+  acceptableExtra:
+  - {fileID: 11400000, guid: 0a3228cba64a88f4d9982bec26689b81, type: 2}
+  barrelPos: {x: 11, y: 3.5}
+  handlePos: {x: 3, y: 0}
+  magazinePos: {x: 11, y: 0}
+  buttPos: {x: -3.5, y: 1.5}
+  extraPos: {x: 0, y: 0}
+  globalPos: {x: 0, y: 0}
+  globalPosUI: {x: -50, y: 0}
+  sizeUI: 5
+  references:
+    version: 2
+    RefIds: []
